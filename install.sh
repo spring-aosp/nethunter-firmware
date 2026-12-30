@@ -124,7 +124,8 @@ REPLACE="
 print_modname() {
   ui_print "*******************************"
   ui_print "      NH Wireless Firmware     "
-  ui_print "  - IamCOD3X & nullptr-t-oss -   "
+  ui_print "          - atom7890 -         "
+  ui_print "  - IamCOD3X & nullptr-t-oss - "
   ui_print "*******************************"
 }
 
